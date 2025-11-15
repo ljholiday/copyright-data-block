@@ -12,6 +12,17 @@ return array(
 		'example' => array(
 			
 		),
+		'attributes' => array(
+			'fallbackCurrentYear' => array(
+				'type' => 'string'
+			),
+			'showStartingYear' => array(
+				'type' => 'boolean'
+			),
+			'startingYear' => array(
+				'type' => 'string'
+			)
+		),
 		'supports' => array(
 			'color' => array(
 				'background' => false,

@@ -7,6 +7,17 @@
 	"category": "widgets",
 	"description": "Displays a copyright date.",
 	"example": {},
+	"attributes": {
+    "fallbackCurrentYear": {
+        "type": "string"
+    },
+    "showStartingYear": {
+        "type": "boolean"
+    },
+    "startingYear": {
+        "type": "string"
+    }
+},
 	"supports": {
     "color": {
         "background": false,
